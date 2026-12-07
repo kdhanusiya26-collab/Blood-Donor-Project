@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Blood Donor Management</title>
+    <link rel="stylesheet" href="blood.css">
+</head>
+<body>
+
+    <h2>Blood Donor Registration</h2>
+
+    <form onsubmit="registerDonor(event)">
+        Donor Name:
+        <input type="text" name="name" required>
+        <br><br>
+
+        Age:
+        <input type="number" name="age" min="18" required>
+        <br><br>
+
+        Gender:
+        <input type="radio" name="gender" value="Male" required> Male
+        <input type="radio" name="gender" value="Female"> Female
+        <br><br>
+
+        Blood Group:
+        <select name="bloodgroup" required>
+            <option value="">Select Blood Group</option>
+            <option>A+</option>
+            <option>A-</option>
+            <option>B+</option>
+            <option>B-</option>
+            <option>AB+</option>
+            <option>AB-</option>
+            <option>O+</option>
+            <option>O-</option>
+        </select>
+        <br><br>
+
+        Location:
+        <input type="text" name="location" required>
+        <br><br>
+
+        Phone Number:
+        <input type="tel" name="phone"
+               pattern="[0-9]{10}" required>
+        <br><br>
+
+        <input type="submit" value="Register">
+        <input type="reset" value="Clear">
+    </form>
+
+    <script src="blood.js"></script>
+</body>
+</html>
