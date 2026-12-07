@@ -1,54 +1,26 @@
-<!DOCTYPE html>
-<html>
-<head>
-    <title>Blood Donor Management</title>
-    <link rel="stylesheet" href="blood.css">
-</head>
-<body>
+<section id="projects">
+    <h2>My Projects</h2>
 
-    <h2>Blood Donor Registration</h2>
+    <div class="project-container">
 
-    <form onsubmit="registerDonor(event)">
-        Donor Name:
-        <input type="text" name="name" required>
-        <br><br>
+        <div class="project-card">
+            <h3>LifeLine - Blood Donor Management System</h3>
+            <p>Blood donor registration and blood group management system.</p>
+            <a href="https://github.com/kdhanusiya26-collab/Blood-Donor-Project"
+               target="_blank" class="btn">View Project</a>
+        </div>
 
-        Age:
-        <input type="number" name="age" min="18" required>
-        <br><br>
+        <div class="project-card">
+            <h3>Student Management System</h3>
+            <p>Student details management system.</p>
+        </div>
 
-        Gender:
-        <input type="radio" name="gender" value="Male" required> Male
-        <input type="radio" name="gender" value="Female"> Female
-        <br><br>
+        <div class="project-card">
+            <h3>Personal Portfolio</h3>
+            <p>My personal portfolio website.</p>
+            <a href="https://github.com/kdhanusiya26-collab/My-Portfolio"
+               target="_blank" class="btn">View Project</a>
+        </div>
 
-        Blood Group:
-        <select name="bloodgroup" required>
-            <option value="">Select Blood Group</option>
-            <option>A+</option>
-            <option>A-</option>
-            <option>B+</option>
-            <option>B-</option>
-            <option>AB+</option>
-            <option>AB-</option>
-            <option>O+</option>
-            <option>O-</option>
-        </select>
-        <br><br>
-
-        Location:
-        <input type="text" name="location" required>
-        <br><br>
-
-        Phone Number:
-        <input type="tel" name="phone"
-               pattern="[0-9]{10}" required>
-        <br><br>
-
-        <input type="submit" value="Register">
-        <input type="reset" value="Clear">
-    </form>
-
-    <script src="blood.js"></script>
-</body>
-</html>
+    </div>
+</section>
