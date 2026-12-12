@@ -1,0 +1,177 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LifeLine - Blood Donor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>LifeLine</h1>
+    <p>Donate Blood, Save Lives</p>
+</header>
+
+<nav class="navbar">
+    <a href="#">Home</a>
+    <a href="#registration">Register Donor</a>
+    <a href="#donors">Donor List</a>
+</nav>
+
+<!-- Registration Section -->
+<div class="container" id="registration">
+    <h2>Blood Donor Registration</h2>
+
+    <form id="donorForm">
+
+        <input type="text" id="name"
+               placeholder="Enter Name" required>
+
+        <input type="number" id="age"
+               placeholder="Enter Age" min="18" max="100" required>
+
+        <select id="gender" required>
+            <option value="">Select Gender</option>
+            <option>Male</option>
+            <option>Female</option>
+            <option>Other</option>
+        </select>
+
+        <select id="blood" required>
+            <option value="">Select Blood Group</option>
+            <option>A+</option>
+            <option>A-</option>
+            <option>B+</option>
+            <option>B-</option>
+            <option>AB+</option>
+            <option>AB-</option>
+            <option>O+</option>
+            <option>O-</option>
+        </select>
+
+        <input type="text" id="location"
+               placeholder="Enter Location" required>
+
+        <input type="tel" id="phone"
+               placeholder="Enter 10 Digit Phone Number"
+               pattern="[0-9]{10}" required>
+
+        <button type="submit">Register Donor</button>
+    </form>
+
+    <p id="result"></p>
+</div>
+
+<!-- Registered Donors Section -->
+<div class="container" id="donors">
+
+    <h2>Registered Donors</h2>
+
+    <!-- Dashboard -->
+    <div class="dashboard">
+
+        <div class="dashboard-card">
+            <h3>Total Donors</h3>
+            <h2 id="donorCount">0</h2>
+        </div>
+
+        <div class="dashboard-card">
+            <h3>A+ Donors</h3>
+            <h2 id="aPositive">0</h2>
+        </div>
+
+        <div class="dashboard-card">
+            <h3>A- Donors</h3>
+            <h2 id="aNegative">0</h2>
+        </div>
+
+        <div class="dashboard-card">
+            <h3>B+ Donors</h3>
+            <h2 id="bPositive">0</h2>
+        </div>
+
+        <div class="dashboard-card">
+            <h3>B- Donors</h3>
+            <h2 id="bNegative">0</h2>
+        </div>
+
+        <div class="dashboard-card">
+            <h3>AB+ Donors</h3>
+            <h2 id="abPositive">0</h2>
+        </div>
+
+        <div class="dashboard-card">
+            <h3>AB- Donors</h3>
+            <h2 id="abNegative">0</h2>
+        </div>
+
+        <div class="dashboard-card">
+            <h3>O+ Donors</h3>
+            <h2 id="oPositive">0</h2>
+        </div>
+
+        <div class="dashboard-card">
+            <h3>O- Donors</h3>
+            <h2 id="oNegative">0</h2>
+        </div>
+
+    </div>
+
+    <!-- Blood Group Filter -->
+    <select id="bloodFilter" onchange="searchDonors()">
+        <option value="">All Blood Groups</option>
+        <option>A+</option>
+        <option>A-</option>
+        <option>B+</option>
+        <option>B-</option>
+        <option>AB+</option>
+        <option>AB-</option>
+        <option>O+</option>
+        <option>O-</option>
+    </select>
+
+    <!-- Search Donor -->
+    <input type="text"
+           id="searchName"
+           placeholder="Search Donor by Name"
+           oninput="searchDonors()">
+
+    <button onclick="loadDonors()">View Donors</button>
+
+    <button onclick="exportDonors()">Download Donor List</button>
+
+    <!-- Donor Table -->
+    <div style="overflow-x:auto;">
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Age</th>
+                    <th>Gender</th>
+                    <th>Blood Group</th>
+                    <th>Location</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+
+            <tbody id="donorList"></tbody>
+        </table>
+
+    </div>
+
+</div>
+
+<footer class="footer">
+    <h3>LifeLine</h3>
+    <p>Donate Blood, Save Lives ❤️</p>
+    <p>Every Drop Counts. Every Life Matters.</p>
+    <p>© 2026 LifeLine. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
